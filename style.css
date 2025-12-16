@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(30, 54%, 90%);
+    font-family: "Outfit", sans-serif;
+    height: 250vh;
+}
+.container{
+    max-width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    height: 100%;
+}
+.container h1,h2{
+    font-family: "Young Serif", serif;
+}
+.content{
+    padding: 30px;
+    background-color:hsl(0, 0%, 100%) ;
+    border-radius: 20px;
+    }
+.content img {
+    width: 700px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+.content h1{
+    color: hsl(24, 5%, 18%);
+    margin-bottom: 20px
+}
+.content p,li{
+    color: hsl(30, 10%, 34%);
+    font-size: 16px;
+}
+.content p{
+    line-height: 30px;
+}
+.content h2 ,td{
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 20px;
+}
+.time{
+    background-color: hsl(330, 100%, 98%);
+    padding: 20px;
+    margin: 20px 0px;
+    border-radius: 15px;
+}
+ul,ol{
+    margin:0px 20px;
+}
+.content .time h3{
+    color: hsl(332, 51%, 32%);
+    margin-bottom: 20px;
+}
+.content .time span{
+    margin-left: 20px;
+    font-weight: 600;
+}
+.content hr{
+    margin: 20px 0px;
+    color: hsl(30, 10%, 34%);
+}
+.content .ingredients p{
+    margin-left: 15px;
+}
+.content .instructions span{
+    font-weight: 600;
+}
+.content .instructions p{
+    margin-left: 15px;
+}
+.content .nutrition table{
+    width: 700px;
+    border-collapse: collapse;
+}
+.row{
+    font-weight: 600;
+    border-bottom: 0.5px solid hsl(30, 10%, 34%) ;
+}
+td{
+        padding: 01px 20px;
+}
